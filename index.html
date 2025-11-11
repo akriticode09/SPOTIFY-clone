@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="spotify-app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="spotify-logo">
+          <img src="images/logo.svg" alt="Spotify Logo">
+        </div>
+        <ul class="nav-links">
+          <li class="active"><img src="images/home.svg" alt=""><span>Home</span></li>
+          <li><img src="images/search.svg" alt=""><span>Search</span></li>
+          <li><img src="images/library.svg" alt=""><span>Your Library</span></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-bottom">
+        <button class="create-playlist">+ Create Playlist</button>
+        <button class="liked-songs">♥ Liked Songs</button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <header class="main-header">
+        <h2>Good Morning</h2>
+      </header>
+
+      <section class="playlist-grid">
+        <div class="playlist-card" data-song="songs/song1.mp3" data-title="Calm Vibes" data-artist="Spotify Mix" data-img="images/song1.jpg">
+          <img src="images/song1.jpg" alt="">
+          <h4>Calm Vibes</h4>
+          <p>Spotify Mix</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song2.mp3" data-title="Top Hits 2025" data-artist="Trending Now" data-img="images/song2.jpg">
+          <img src="images/song2.jpg" alt="">
+          <h4>Top Hits 2025</h4>
+          <p>Trending Now</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song3.mp3" data-title="Chill Beats" data-artist="Focus Mode" data-img="images/song3.jpg">
+          <img src="images/song3.jpg" alt="">
+          <h4>Chill Beats</h4>
+          <p>Focus Mode</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song4.mp3" data-title="Workout Mix" data-artist="Fitness Power" data-img="images/song4.jpg">
+          <img src="images/song4.jpg" alt="">
+          <h4>Workout Mix</h4>
+          <p>Fitness Power</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song5.mp3" data-title="Retro Classics" data-artist="Golden Era" data-img="images/song5.jpg">
+          <img src="images/song5.jpg" alt="">
+          <h4>Retro Classics</h4>
+          <p>Golden Era</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song6.mp3" data-title="Mind Games" data-artist="Mind Play" data-img="images/song6.jpg">
+          <img src="images/song6.jpg" alt="">
+          <h4>Mind Games</h4>
+          <p>Mind Play</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song7.mp3" data-title="loving self" data-artist="lover" data-img="images/song7.jpg">
+          <img src="images/song7.jpg" alt="">
+          <h4>Loving self</h4>
+          <p>Lover</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song8.mp3" data-title="Pretty Lady" data-artist="Lady Gaga" data-img="images/song8.jpg">
+          <img src="images/song8.jpg" alt="">
+          <h4>Pretty Lady</h4>
+          <p>Lady Gaga</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song9.mp3" data-title="Dancing Gang" data-artist="Gangster" data-img="images/song9.jpg">
+          <img src="images/song9.jpg" alt="">
+          <h4>Dancing Gang</h4>
+          <p>Gangster</p>
+        </div>
+
+        <div class="playlist-card" data-song="songs/song10.mp3" data-title="Green Forest" data-artist="Facts" data-img="images/song10.jpg">
+          <img src="images/song10.jpg" alt="">
+          <h4>Green Forest</h4>
+          <p>Facts</p>
+        </div>
+
+      </section>
+    </main>
+
+  </div>
+
+  <!-- PLAYER -->
+  <div class="bottom-player">
+    <div class="track-info">
+      <img id="track-img" src="images/song1.jpg" alt="">
+      <div>
+        <h5 id="track-title">No song selected</h5>
+        <p id="track-artist">---</p>
+      </div>
+    </div>
+
+    <div class="player-controls">
+      <button id="prev" title="Previous">&#9664;&#9664;</button>
+      <button id="play" title="Play">&#9654;</button>
+      <button id="next" title="Next">&#9654;&#9654;</button>
+      <input type="range" id="progress" value="0" min="0" max="100">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
